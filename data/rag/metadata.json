@@ -1,0 +1,41 @@
+{
+  "name": "local-rag-kb",
+  "version": "0.3.0",
+  "generated_at": "2026-04-19T04:58:11.360078+00:00",
+  "inputs": [
+    "E:/cityu/8007pj/data/rag/sources/math-mathematical-functions-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/re-regular-expression-operations-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/itertools-functions-creating-iterators-for-efficient-looping-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/collections-container-datatypes-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/json-json-encoder-and-decoder-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/datetime-basic-date-and-time-types-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/sqlite3-db-api-2-0-interface-for-sqlite-databases-8212-python-3-14-4-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/numpy-array-8212-numpy-v2-4-manual.md",
+    "E:/cityu/8007pj/data/rag/sources/numpy-mean-8212-numpy-v2-4-manual.md",
+    "E:/cityu/8007pj/data/rag/sources/numpy-sum-8212-numpy-v2-4-manual.md",
+    "E:/cityu/8007pj/data/rag/sources/numpy-reshape-8212-numpy-v2-4-manual.md",
+    "E:/cityu/8007pj/data/rag/sources/pandas-read-csv-8212-pandas-3-0-2-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/pandas-dataframe-merge-8212-pandas-3-0-2-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/pandas-dataframe-groupby-8212-pandas-3-0-2-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/pandas-dataframe-to-sql-8212-pandas-3-0-2-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/developer-interface-8212-requests-2-33-1-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/matplotlib-pyplot-plot-8212-matplotlib-3-10-8-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/matplotlib-pyplot-figure-8212-matplotlib-3-10-8-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/matplotlib-pyplot-show-8212-matplotlib-3-10-8-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/train-test-split-8212-scikit-learn-1-8-0-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/standardscaler-8212-scikit-learn-1-8-0-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/logisticregression-8212-scikit-learn-1-8-0-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/accuracy-score-8212-scikit-learn-1-8-0-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/torch-tensor-8212-pytorch-2-11-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/linear-8212-pytorch-2-11-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/relu-8212-pytorch-2-11-documentation.md",
+    "E:/cityu/8007pj/data/rag/sources/tf-keras-layers-dense-nbsp-nbsp-tensorflow-v2-16-1.md",
+    "E:/cityu/8007pj/data/rag/sources/tf-keras-sequential-nbsp-nbsp-tensorflow-v2-16-1.md"
+  ],
+  "chunk_count": 7068,
+  "mode": {
+    "append": true,
+    "dedupe": true
+  },
+  "generator": "scripts/build_rag_chunks.py"
+}

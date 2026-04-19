@@ -1,0 +1,254 @@
+[
+  {
+    "url": "https://docs.python.org/3/library/math.html",
+    "title": "math — Mathematical functions &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\math-mathematical-functions-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "math"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/re.html",
+    "title": "re — Regular expression operations &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\re-regular-expression-operations-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "re"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/itertools.html",
+    "title": "itertools — Functions creating iterators for efficient looping &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\itertools-functions-creating-iterators-for-efficient-looping-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "itertools"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/collections.html",
+    "title": "collections — Container datatypes &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\collections-container-datatypes-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "collections"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/json.html",
+    "title": "json — JSON encoder and decoder &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\json-json-encoder-and-decoder-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "json"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "title": "datetime — Basic date and time types &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\datetime-basic-date-and-time-types-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "datetime"
+    ]
+  },
+  {
+    "url": "https://docs.python.org/3/library/sqlite3.html",
+    "title": "sqlite3 — DB-API 2.0 interface for SQLite databases &#8212; Python 3.14.4 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\sqlite3-db-api-2-0-interface-for-sqlite-databases-8212-python-3-14-4-documentation.md",
+    "tags": [
+      "python",
+      "sqlite3"
+    ]
+  },
+  {
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.array.html",
+    "title": "numpy.array &#8212; NumPy v2.4 Manual",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\numpy-array-8212-numpy-v2-4-manual.md",
+    "tags": [
+      "numpy",
+      "array"
+    ]
+  },
+  {
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.mean.html",
+    "title": "numpy.mean &#8212; NumPy v2.4 Manual",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\numpy-mean-8212-numpy-v2-4-manual.md",
+    "tags": [
+      "numpy",
+      "mean"
+    ]
+  },
+  {
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.sum.html",
+    "title": "numpy.sum &#8212; NumPy v2.4 Manual",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\numpy-sum-8212-numpy-v2-4-manual.md",
+    "tags": [
+      "numpy",
+      "sum"
+    ]
+  },
+  {
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.reshape.html",
+    "title": "numpy.reshape &#8212; NumPy v2.4 Manual",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\numpy-reshape-8212-numpy-v2-4-manual.md",
+    "tags": [
+      "numpy",
+      "reshape"
+    ]
+  },
+  {
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html",
+    "title": "pandas.read_csv &#8212; pandas 3.0.2 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\pandas-read-csv-8212-pandas-3-0-2-documentation.md",
+    "tags": [
+      "pandas",
+      "read_csv"
+    ]
+  },
+  {
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html",
+    "title": "pandas.DataFrame.merge &#8212; pandas 3.0.2 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\pandas-dataframe-merge-8212-pandas-3-0-2-documentation.md",
+    "tags": [
+      "pandas",
+      "merge"
+    ]
+  },
+  {
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html",
+    "title": "pandas.DataFrame.groupby &#8212; pandas 3.0.2 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\pandas-dataframe-groupby-8212-pandas-3-0-2-documentation.md",
+    "tags": [
+      "pandas",
+      "groupby"
+    ]
+  },
+  {
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_sql.html",
+    "title": "pandas.DataFrame.to_sql &#8212; pandas 3.0.2 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\pandas-dataframe-to-sql-8212-pandas-3-0-2-documentation.md",
+    "tags": [
+      "pandas",
+      "to_sql"
+    ]
+  },
+  {
+    "url": "https://requests.readthedocs.io/en/latest/api/",
+    "title": "Developer Interface &#8212; Requests 2.33.1 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\developer-interface-8212-requests-2-33-1-documentation.md",
+    "tags": [
+      "requests",
+      "http"
+    ]
+  },
+  {
+    "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html",
+    "title": "matplotlib.pyplot.plot &#8212; Matplotlib 3.10.8 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\matplotlib-pyplot-plot-8212-matplotlib-3-10-8-documentation.md",
+    "tags": [
+      "matplotlib",
+      "plot"
+    ]
+  },
+  {
+    "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.figure.html",
+    "title": "matplotlib.pyplot.figure &#8212; Matplotlib 3.10.8 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\matplotlib-pyplot-figure-8212-matplotlib-3-10-8-documentation.md",
+    "tags": [
+      "matplotlib",
+      "figure"
+    ]
+  },
+  {
+    "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.show.html",
+    "title": "matplotlib.pyplot.show &#8212; Matplotlib 3.10.8 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\matplotlib-pyplot-show-8212-matplotlib-3-10-8-documentation.md",
+    "tags": [
+      "matplotlib",
+      "show"
+    ]
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+    "title": "train_test_split &#8212; scikit-learn 1.8.0 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\train-test-split-8212-scikit-learn-1-8-0-documentation.md",
+    "tags": [
+      "sklearn",
+      "train_test_split"
+    ]
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html",
+    "title": "StandardScaler &#8212; scikit-learn 1.8.0 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\standardscaler-8212-scikit-learn-1-8-0-documentation.md",
+    "tags": [
+      "sklearn",
+      "standardscaler"
+    ]
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+    "title": "LogisticRegression &#8212; scikit-learn 1.8.0 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\logisticregression-8212-scikit-learn-1-8-0-documentation.md",
+    "tags": [
+      "sklearn",
+      "logisticregression"
+    ]
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html",
+    "title": "accuracy_score &#8212; scikit-learn 1.8.0 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\accuracy-score-8212-scikit-learn-1-8-0-documentation.md",
+    "tags": [
+      "sklearn",
+      "accuracy_score"
+    ]
+  },
+  {
+    "url": "https://pytorch.org/docs/stable/generated/torch.tensor.html",
+    "title": "torch.tensor &#8212; PyTorch 2.11 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\torch-tensor-8212-pytorch-2-11-documentation.md",
+    "tags": [
+      "torch",
+      "tensor"
+    ]
+  },
+  {
+    "url": "https://pytorch.org/docs/stable/generated/torch.nn.Linear.html",
+    "title": "Linear &#8212; PyTorch 2.11 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\linear-8212-pytorch-2-11-documentation.md",
+    "tags": [
+      "torch",
+      "linear"
+    ]
+  },
+  {
+    "url": "https://pytorch.org/docs/stable/generated/torch.nn.ReLU.html",
+    "title": "ReLU &#8212; PyTorch 2.11 documentation",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\relu-8212-pytorch-2-11-documentation.md",
+    "tags": [
+      "torch",
+      "relu"
+    ]
+  },
+  {
+    "url": "https://www.tensorflow.org/api_docs/python/tf/keras/layers/Dense",
+    "title": "tf.keras.layers.Dense &nbsp;|&nbsp; TensorFlow v2.16.1",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\tf-keras-layers-dense-nbsp-nbsp-tensorflow-v2-16-1.md",
+    "tags": [
+      "tensorflow",
+      "dense"
+    ]
+  },
+  {
+    "url": "https://www.tensorflow.org/api_docs/python/tf/keras/Sequential",
+    "title": "tf.keras.Sequential &nbsp;|&nbsp; TensorFlow v2.16.1",
+    "file": "E:\\cityu\\8007pj\\data\\rag\\sources\\tf-keras-sequential-nbsp-nbsp-tensorflow-v2-16-1.md",
+    "tags": [
+      "tensorflow",
+      "sequential"
+    ]
+  }
+]

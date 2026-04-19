@@ -1,8 +1,8 @@
 from dataclasses import dataclass
 from typing import List
 
+from .benchmark_loader import BenchmarkItem
 from .evaluation import evaluate_one
-from .mbpp_loader import MBPPItem
 from .models import CodeGenerator, GenerationResult
 from .retrieval import SimpleDocRetriever
 
@@ -39,7 +39,7 @@ class VerificationPipeline:
             "Output only runnable Python code."
         )
 
-    def run_one(self, item: MBPPItem) -> PipelineOutput:
+    def run_one(self, item: BenchmarkItem) -> PipelineOutput:
         # baseline 不加检索约束，用来对照验证导向流程的效果。
         baseline = self.generator.generate(item.prompt)
         baseline_score = evaluate_one(item, baseline.code)
@@ -68,12 +68,20 @@ class VerificationPipeline:
                 "syntax_ok": baseline_score.syntax_ok,
                 "tests_passed": baseline_score.tests_passed,
                 "api_precision": baseline_score.api_precision,
+                "third_party_api_precision": baseline_score.third_party_api_precision,
+                "param_precision": baseline_score.param_precision,
                 "hallucination_density": baseline_score.hallucination_density,
+                "failure_type": baseline_score.failure_type,
+                "failure_message": baseline_score.failure_message,
             },
             verified_eval={
                 "syntax_ok": verified_score.syntax_ok,
                 "tests_passed": verified_score.tests_passed,
                 "api_precision": verified_score.api_precision,
+                "third_party_api_precision": verified_score.third_party_api_precision,
+                "param_precision": verified_score.param_precision,
                 "hallucination_density": verified_score.hallucination_density,
+                "failure_type": verified_score.failure_type,
+                "failure_message": verified_score.failure_message,
             },
         )
